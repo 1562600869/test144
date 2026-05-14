@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>协同文档系统</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📄 协同文档系统</h1>
+            <button id="createBtn" class="btn btn-primary">创建新文档</button>
+        </header>
+        <main>
+            <div id="docList" class="doc-list"></div>
+        </main>
+    </div>
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>创建新文档</h3>
+            <input type="text" id="docName" placeholder="输入文档名称" class="input">
+            <div class="modal-actions">
+                <button id="cancelBtn" class="btn btn-secondary">取消</button>
+                <button id="confirmBtn" class="btn btn-primary">创建</button>
+            </div>
+        </div>
+    </div>
+    <script src="/static/index.js"></script>
+</body>
+</html>
